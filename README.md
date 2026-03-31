@@ -169,7 +169,7 @@ MIT License
 
 ## 👨‍💻 Author
 
-**Suman**
+**Vishwa K** **Sivaganesh H** **Gurunathan R** **Saruganesh G** **Noor Mohamed Halith R** **Suman R** 
 
 * GitHub: https://github.com/Suman4785213
 
